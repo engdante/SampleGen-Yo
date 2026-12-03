@@ -1,0 +1,16 @@
+# build output
+.gradle/
+build/
+.cxx/
+*.apk
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# model weights (downloaded by the app at runtime)
+*.gguf
+
+# local test material
+benchmark/
